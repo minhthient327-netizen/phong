@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Cáo Phó - Phong</title>
+
+    <style>
+      body {
+        font-family: "Times New Roman", serif;
+        background: linear-gradient(135deg, #1a1a1a, #333);
+        margin: 0;
+        padding: 0;
+        text-align: center;
+        color: white;
+      }
+
+      .container {
+        background: rgba(0, 0, 0, 0.8);
+        max-width: 600px;
+        margin: 60px auto;
+        padding: 30px;
+        border: 2px solid gold;
+        border-radius: 15px;
+        box-shadow: 0 0 20px rgba(255, 215, 0, 0.5);
+        animation: fadeIn 2s ease-in-out;
+      }
+
+      h1 {
+        font-size: 42px;
+        color: gold;
+        margin-bottom: 10px;
+        letter-spacing: 3px;
+        animation: glow 2s infinite alternate;
+      }
+
+      h2 {
+        font-size: 26px;
+        margin: 15px 0;
+      }
+
+      .image img {
+        width: 200px;
+        border-radius: 10px;
+        border: 3px solid gold;
+        animation: zoomIn 2s ease;
+      }
+
+      .info {
+        font-size: 18px;
+        line-height: 1.8;
+      }
+
+      .footer {
+        margin-top: 30px;
+        font-style: italic;
+        opacity: 0.8;
+      }
+
+      /* Hiệu ứng */
+      @keyframes fadeIn {
+        from {
+          opacity: 0;
+          transform: translateY(20px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      @keyframes glow {
+        from {
+          text-shadow: 0 0 5px gold;
+        }
+        to {
+          text-shadow: 0 0 20px gold;
+        }
+      }
+
+      @keyframes zoomIn {
+        from {
+          transform: scale(0.8);
+          opacity: 0;
+        }
+        to {
+          transform: scale(1);
+          opacity: 1;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h1>CÁO PHÓ</h1>
+
+      <div class="image">
+        <img src="phong.jpg" alt="Hình ảnh người mất" />
+      </div>
+
+      <h2>Ông: PHONG</h2>
+
+      <div class="info">
+        <p>Sinh ngày: 01/01/2004</p>
+        <p>Đã từ trần vào ngày: 22/4/2026</p>
+        <p>Hưởng dương: 22 tuổi</p>
+      </div>
+
+      <div class="footer">
+        <p>Gia đình chúng tôi vô cùng thương tiếc báo tin.</p>
+      </div>
+    </div>
+  </body>
+</html>
